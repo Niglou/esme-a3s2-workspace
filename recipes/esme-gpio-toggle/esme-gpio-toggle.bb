@@ -17,7 +17,7 @@ SRC_URI = ""
 inherit pkgconfig update-rc.d
 
 INITSCRIPT_PACKAGES = "${PN}"
-INITSCRIPT_NAME = "esme-gpio-toggle"
+INITSCRIPT_NAME = "esme-gpio26-toggle"
 
 DEPENDS = "libgpiod (< 2.0)"
 
