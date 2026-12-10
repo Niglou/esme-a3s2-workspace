@@ -14,7 +14,11 @@ LIC_FILES_CHKSUM = ""
 
 # No information for SRC_URI yet (only an external source tree was specified)
 SRC_URI = ""
-inherit pkgconfig
+inherit pkgconfig update-rc.d
+
+INITSCRIPT_PACKAGES = "${PN}"
+INITSCRIPT_NAME = "esme-gpio-toggle"
+
 DEPENDS = "libgpiod (< 2.0)"
 
 # NOTE: this is a Makefile-only piece of software, so we cannot generate much of the
@@ -33,6 +37,6 @@ do_compile () {
 
 do_install () {
 	# This is a guess; additional arguments may be required
-	oe_runmake install INSTALL_DIR=${D} install
+	oe_runmake INSTALL_DIR=${D} install
 }
 
