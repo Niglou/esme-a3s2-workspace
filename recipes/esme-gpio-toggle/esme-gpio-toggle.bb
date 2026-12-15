@@ -13,7 +13,10 @@ LICENSE = "CLOSED"
 LIC_FILES_CHKSUM = ""
 
 # No information for SRC_URI yet (only an external source tree was specified)
-SRC_URI = ""
+SRC_URI = "git://github.com/Niglou/esme-a3s2-gpio-toggle.git;protocol=https;branch=master"
+SRCREV = "bf07bd98949a21de587f31ba713b1fb65c5f3d8e"
+S = "${WORKDIR}/git"
+
 inherit pkgconfig update-rc.d
 
 INITSCRIPT_PACKAGES = "${PN}"
